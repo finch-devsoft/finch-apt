@@ -1,0 +1,18 @@
+Origin: Finch Developer Software
+Label: Finch
+Suite: stable
+Codename: stable
+Date: Wed, 30 Dec 2026 21:28:10 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Finch IDE APT repository
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e        0 main/binary-amd64/Packages
+ 9e9f06dbf9138e60bff04e1836aaab41       29 main/binary-amd64/Packages.gz
+ 429ee2b8bf7ac716377271f5cfbe444e     8567 main/binary-arm64/Packages
+ b82b6cd2d5dfeddceb82c54c1f8e9b32     2424 main/binary-arm64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-amd64/Packages
+ 587c506fb2ef51bafb78b07f4d000006ca61c045e92fe062f9636eb7d4e58b88       29 main/binary-amd64/Packages.gz
+ 947d403ea8c86efed5779656e234f4a070ee96a5fd6390e110b54157df5f7454     8567 main/binary-arm64/Packages
+ 1acc23bff3e0eb02962721f770a913ebe6ffde4dc752d6fc3a4dddd166cc5616     2424 main/binary-arm64/Packages.gz

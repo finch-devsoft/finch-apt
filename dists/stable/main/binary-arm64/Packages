@@ -1,0 +1,203 @@
+Package: finch-cmonster
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268595
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Tame C, C++, and C#.
+  Built for native C, C++, and C# work. Heavyweight capability with a focused language scope.
+Filename: pool/main/finch-cmonster-1.1.0-linux-arm64.deb
+Size: 69485620
+MD5sum: fbcdf61fb14bdcf6b4150dd564b100c7
+SHA256: 5a84f9a4b559e7a7eddd2ab3a7107af9c40c29f49aa62a243a4a932e479f8dff
+
+Package: finch-code
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268570
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Every language. One IDE. Like IntelliJ IDEA, but better.
+  The flagship all-language IDE. Supports every language and file type, with a big feature set and a bigger footprint — not ideal for low-RAM machines.
+Filename: pool/main/finch-code-1.1.0-linux-arm64.deb
+Size: 69286980
+MD5sum: 7b742c2d80c7ed70d71213733a15f572
+SHA256: c1a501daa64364c77eab480ce68f1765de5727f4a3d26074a92cdb4244b697d7
+
+Package: finch-cup-of-java
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268592
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Fresh-brewed Java IDE.
+  A dedicated Java IDE. Brew, edit, and build Java classes, with Maven/Gradle and build scripts viewable in the tree.
+Filename: pool/main/finch-cup-of-java-1.1.0-linux-arm64.deb
+Size: 69337144
+MD5sum: 1fac1c21b309089c61e3bb972e5a0833
+SHA256: a26ff884053e8deaade8b8b75b4a408d4dcc43f3024e698a619380c797417eec
+
+Package: finch-database
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268584
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: PostgreSQL, SQL, JSON, and data files.
+  Focused data IDE for SQL/PostgreSQL queries, schemas, JSON, and CSV files — plus Dockerized PostgreSQL helpers.
+Filename: pool/main/finch-database-1.1.0-linux-arm64.deb
+Size: 69387604
+MD5sum: d61229869dbe2e55b155bc44f2ecf30c
+SHA256: 60b8d37aee375cc562a2135545c4ab9f3b56d658a7eebe2fda3fbb88d7d0d9d1
+
+Package: finch-docker-ide
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268576
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Containers, Compose, and remote dev.
+  Built-in Docker desktop & container workspace: Dockerfiles, Compose files, container lifecycle, remote dev containers, and Docker-in-Docker helpers.
+Filename: pool/main/finch-docker-1.1.0-linux-arm64.deb
+Size: 69292478
+MD5sum: b7f67c6e451b63daf69e23a162bc0e2d
+SHA256: e10483968bf1653ec01d289f29f97eae2cb3d67e4a5bd67b5da4b03b79709aa0
+
+Package: finch-etcetera
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268571
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Ruby, Kotlin, Swift, and dozens more.
+  The polyglot specialist for everything outside the other lanes: Ruby, Kotlin, Swift, Lua, R, Julia, Haskell, Elixir, Dart, and more.
+Filename: pool/main/finch-etcetera-1.1.0-linux-arm64.deb
+Size: 69327062
+MD5sum: 397686bd0355f27f3de44636d3f041f7
+SHA256: 9009ecb1bb23a78e1d29f9a1fa2bb89bc97b37fc3b4cc1f7a7c0a79030f213dd
+
+Package: finch-php
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268563
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Dynamic web backend powerhouse.
+  Dedicated PHP IDE with composer.json support, syntax-aware editing, and Docker PHP runtime helpers.
+Filename: pool/main/finch-php-1.1.0-linux-arm64.deb
+Size: 69456820
+MD5sum: b0242f72cdc1e095458488b01b38c7cd
+SHA256: 9c9ef9c8baafff11596302b7d72d4d8cc47578570333a4f45e4472937cb0b61e
+
+Package: finch-pyde
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268586
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Python, without the bloat.
+  A lightweight, dedicated Python IDE. Edit Python files with full tools; view any other file in a shared folder read-only.
+Filename: pool/main/finch-pyde-1.1.0-linux-arm64.deb
+Size: 69271708
+MD5sum: 8a21a9ca22bcac255bcb6b967ea57d13
+SHA256: 3b09337b8ce35c37ee6c2012c80fcec12a421006f380560a2be083d0b9bcadc6
+
+Package: finch-rustygo
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268613
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Systems speed for Rust and Go.
+  Dual-language IDE for Rust and Go developers. Native editing for .rs, .go, Cargo manifests, and Go module files.
+Filename: pool/main/finch-rustygo-1.1.0-linux-arm64.deb
+Size: 69525690
+MD5sum: 2d66379c28f57bf191dcfcad67e62cf9
+SHA256: 43cae342679b3385961e0477ef4a3d6aa86cc6e867a4750f7a1b8a1394b33584
+
+Package: finch-script
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268576
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: JavaScript & TypeScript, fast and focused.
+  Purpose-built IDE for JavaScript and TypeScript. Edit JS/TS natively; other files in your folder open in view-only mode and stay in sync across IDEs.
+Filename: pool/main/finch-script-1.1.0-linux-arm64.deb
+Size: 69277168
+MD5sum: 895a32eb524359ad814993ce1909a77a
+SHA256: 8d3935ddb540022aa157dc0934e8a3060d1c55281eee065d484cd25b3302d275
+
+Package: finch-shell
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268589
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Scripts that ship.
+  Terminal-first scripting IDE for Bash, Shell, PowerShell, and Batch with an integrated terminal front and center.
+Filename: pool/main/finch-shell-1.1.0-linux-arm64.deb
+Size: 69293046
+MD5sum: 21b7db7cdd038b2a839a5d3a6df24013
+SHA256: a47ed3f1fe995c014f6815e4d8780965402ec2332db5e9451c277cf930b43e50
+
+Package: finch-webby
+Version: 1.1.0
+Architecture: arm64
+Maintainer: Finch Developer Software <support@finchcode.dev>
+Installed-Size: 268619
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://finchcode.surge.sh
+Description: Beautiful markup & styles.
+  A crisp, colorful IDE dedicated to HTML and CSS. Open any web project folder and edit markup and styles while viewing scripts read-only.
+Filename: pool/main/finch-webby-1.1.0-linux-arm64.deb
+Size: 69346644
+MD5sum: 07b5636d44bb8e746dabaa0ea1144760
+SHA256: e999d718d6e30c5f40603b4fcc9255f489d004940aa31ff7a11240fc35a975d4

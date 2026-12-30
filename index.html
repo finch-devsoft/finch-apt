@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Finch APT Repository</title>
+  <meta name="description" content="Official Finch IDE APT repository for Debian/Ubuntu. Install once and get upgrades with sudo apt upgrade." />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --bg2: #12161c;
+      --card: #151a21;
+      --line: #263040;
+      --text: #edf2f7;
+      --muted: #9aa7b5;
+      --accent: #f28a2e;
+      --accent2: #ff5e3a;
+      --green: #3dd68c;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--sans); background: radial-gradient(1200px 500px at 20% -10%, #3a1f10 0%, transparent 60%), var(--bg); color: var(--text); line-height: 1.5; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 40px 20px 72px; }
+    .hero { padding: 28px 0 18px; }
+    .badge { display: inline-block; padding: 6px 10px; border: 1px solid #5a3520; color: #ffd7bf; background: #2a1710; border-radius: 999px; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+    h1 { font-size: clamp(32px, 5vw, 56px); line-height: 1.05; margin: 16px 0 12px; }
+    h1 .accent { color: var(--accent); }
+    p.lead { max-width: 780px; color: var(--muted); font-size: 18px; margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 28px 0; }
+    .card { background: linear-gradient(180deg, #171d26 0%, var(--card) 100%); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+    .card h2 { margin: 0 0 10px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); }
+    pre { margin: 0; background: #0a0f14; border: 1px solid #223042; color: #e7edf3; padding: 16px; border-radius: 10px; overflow-x: auto; font-family: var(--mono); font-size: 14px; line-height: 1.6; }
+    code { font-family: var(--mono); }
+    .cmd { color: #9ef0c0; }
+    .comment { color: #7e8a98; }
+    .section { margin-top: 28px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; background: #11161d; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #1f2833; vertical-align: top; }
+    th { color: #d7e1eb; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; background: #161c24; }
+    tr:last-child td { border-bottom: none; }
+    .pkg { color: #ffd09a; font-family: var(--mono); font-size: 13px; }
+    .muted { color: var(--muted); }
+    a { color: #ffb06a; }
+    .footer { margin-top: 36px; color: var(--muted); font-size: 14px; }
+    .pill { display: inline-block; margin-right: 8px; margin-top: 8px; padding: 4px 10px; border-radius: 999px; background: #132018; border: 1px solid #234232; color: #b9f0d1; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <span class="badge">Finch Developer Software</span>
+      <h1>Finch <span class="accent">APT</span> Repository</h1>
+      <p class="lead">Install Finch IDEs on Debian/Ubuntu with a real APT repository. After setup, upgrades come through your normal system update flow — including <code>sudo apt upgrade</code>.</p>
+      <div>
+        <span class="pill">amd64</span>
+        <span class="pill">arm64</span>
+        <span class="pill">stable</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>1. One-line setup</h2>
+        <p class="muted" style="margin-bottom:12px;">Adds the Finch repo to your system and refreshes package indexes.</p>
+        <pre><code><span class="cmd">curl -fsSL https://finch-devsoft.github.io/finch-apt/setup.sh | bash</span></code></pre>
+      </div>
+      <div class="card">
+        <h2>2. Install an IDE</h2>
+        <p class="muted" style="margin-bottom:12px;">Pick the IDE for your workflow (flagship shown below).</p>
+        <pre><code><span class="cmd">sudo apt install finch-code</span></code></pre>
+      </div>
+      <div class="card">
+        <h2>3. Get upgrades automatically</h2>
+        <p class="muted" style="margin-bottom:12px;">Future Finch releases are delivered as normal package upgrades.</p>
+        <pre><code><span class="cmd">sudo apt update && sudo apt upgrade</span></code></pre>
+      </div>
+    </div>
+
+    <div class="section card">
+      <h2>Manual setup</h2>
+      <p class="muted" style="margin-bottom:12px;">If you prefer not to pipe a script, add the source list directly:</p>
+      <pre><code><span class="comment"># Add the Finch APT repository</span>
+echo "deb [trusted=yes] https://finch-devsoft.github.io/finch-apt stable main" | sudo tee /etc/apt/sources.list.d/finch-code.list
+
+<span class="comment"># Refresh and install</span>
+sudo apt update
+sudo apt install finch-code</code></pre>
+    </div>
+
+    <div class="section">
+      <h2>Available packages</h2>
+      <p class="muted">All 12 Finch IDEs. Install only the one you need, or install several side by side.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>APT package</th>
+            <th>Product</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+              <td><span class="pkg">finch-code</span></td>
+              <td>Finch Code IDE</td>
+              <td class="muted">Every language. One IDE. Like IntelliJ IDEA, but better.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-script</span></td>
+              <td>Finch Script</td>
+              <td class="muted">JavaScript & TypeScript, fast and focused.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-pyde</span></td>
+              <td>Finch Pyde</td>
+              <td class="muted">Python, without the bloat.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-rustygo</span></td>
+              <td>Finch Rustygo</td>
+              <td class="muted">Systems speed for Rust and Go.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-cmonster</span></td>
+              <td>Finch CMonster</td>
+              <td class="muted">Tame C, C++, and C#.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-cup-of-java</span></td>
+              <td>Finch Cup of Java</td>
+              <td class="muted">Fresh-brewed Java IDE.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-database</span></td>
+              <td>Finch Database</td>
+              <td class="muted">PostgreSQL, SQL, JSON, and data files.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-webby</span></td>
+              <td>Finch Webby</td>
+              <td class="muted">Beautiful markup & styles.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-shell</span></td>
+              <td>Finch Shell</td>
+              <td class="muted">Scripts that ship.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-docker-ide</span></td>
+              <td>Finch Docker Support IDE</td>
+              <td class="muted">Containers, Compose, and remote dev.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-php</span></td>
+              <td>Finch PHP IDE</td>
+              <td class="muted">Dynamic web backend powerhouse.</td>
+            </tr>
+            <tr>
+              <td><span class="pkg">finch-etcetera</span></td>
+              <td>Finch Etcetera</td>
+              <td class="muted">Ruby, Kotlin, Swift, and dozens more.</td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section card">
+      <h2>How upgrades work</h2>
+      <p class="muted">This is a standard APT repository hosted on GitHub Pages. When a new Finch release is published, updated <code>.deb</code> packages are added to this repo and the APT metadata is regenerated. Any machine that ran the setup will see the new version on the next <code>apt update</code> and can upgrade with <code>apt upgrade</code> (or by upgrading the specific package).</p>
+      <pre style="margin-top:12px;"><code><span class="comment"># Upgrade everything, including Finch IDEs</span>
+sudo apt update && sudo apt upgrade
+
+<span class="comment"># Or upgrade just one Finch IDE</span>
+sudo apt install --only-upgrade finch-pyde</code></pre>
+    </div>
+
+    <div class="footer">
+      <p>Maintained by <a href="https://github.com/finch-devsoft">Finch Developer Software</a>. Source for this repo: <a href="https://github.com/finch-devsoft/finch-apt">finch-devsoft/finch-apt</a>. Product downloads and releases: <a href="https://github.com/finch-devsoft/finch-code/releases">finch-devsoft/finch-code</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
